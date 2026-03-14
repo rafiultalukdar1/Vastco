@@ -15,9 +15,7 @@ $(document).ready(function() {
 		}
 	});
 
-
 	// category slider 
-
 	var swiper = new Swiper(".categorySlider", {
 		loop: true,
 		spaceBetween: 20,
@@ -63,7 +61,6 @@ $(document).ready(function() {
 	});
 
 	// noticiation marquee animation 
-
 	  $('.slick-slider').slick({
         slidesToShow: 1,
         slidesToScroll: 1,
@@ -80,10 +77,8 @@ $(document).ready(function() {
         swipe: false,
         touchMove: false,
     });
-	
 
 	// recomanded slider 
-
 	var swiper2 = new Swiper(".recomandedSlider", {
 		loop: true,
 		spaceBetween: 20,
@@ -112,7 +107,6 @@ $(document).ready(function() {
 	});
 
 	// plate slider 
-
 	var swiper3 = new Swiper(".PlateSlider", {
 		loop: true,
 		spaceBetween: 20,
@@ -139,6 +133,7 @@ $(document).ready(function() {
 			}
 		}
 	});
+
 	var swiper4 = new Swiper(".PlateSlider2", {
 		loop: true,
 		spaceBetween: 20,
@@ -165,9 +160,6 @@ $(document).ready(function() {
 			}
 		}
 	});
-
-
-
 	// accodion fucntion 
 
 	 
@@ -177,15 +169,10 @@ $(document).ready(function() {
 $('.prAccordionContent').hide();
 
 		$('.prAccordion-header').on('click', function () {
-
 			const parentItem = $(this).closest('.prAccordion-item');
 			const content = parentItem.find('.prAccordionContent');
 			const icon = $(this).find('i');
-
-			// toggle content
 			content.slideToggle(300);
-
-			// toggle icon
 			if (icon.hasClass('fa-plus')) {
 				icon.removeClass('fa-plus').addClass('fa-minus');
 			} else {

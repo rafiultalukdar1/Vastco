@@ -288,8 +288,6 @@ input::-webkit-inner-spin-button {
     color: #797979;
 }
 
-/*============ header area style end hare ========== */
-
 /*========== .category slider area style =========== */
 
 .categorySlider-wrapper {
@@ -729,7 +727,6 @@ input::-webkit-inner-spin-button {
 .footer-actions ul {
     gap: 20px;
 }
-
 /*============ Product List Page ========== */
 
 .mainProductBody {
@@ -786,7 +783,6 @@ input::-webkit-inner-spin-button {
     max-width: 90%;
     margin-inline: auto;
 }
-
 /*=========== Product Inner Page ========== */
 
 .ProductInnerBody {
