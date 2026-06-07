@@ -272,11 +272,10 @@ input::-webkit-inner-spin-button {
     border-radius: 50px;
     background: #EDEDED;
     width: 100%;
-    color: #fff;
+    color: #000;
 }
 
 .memberRegistraion {
-    /*! width: 7%; */
     padding: 10px;
 }
 
@@ -318,7 +317,7 @@ input::-webkit-inner-spin-button {
 
 .categorySlider-wrapper button {
     font-size: 25px;
-    color: #EDEDED;
+    color: #000;
 }
 
 .categoryItem {
@@ -339,7 +338,7 @@ input::-webkit-inner-spin-button {
     top: 50%;
     transform: translateY(-50%);
     font-size: 25px;
-    color: #EDEDED;
+    color: #000;
     z-index: 10;
 }
 
@@ -430,7 +429,7 @@ input::-webkit-inner-spin-button {
     display: flex;
     align-items: center;
     font-size: 20px;
-    color: #EDEDED;
+    color: #000;
 }
 
 .recomandedslider-area {
@@ -441,12 +440,11 @@ input::-webkit-inner-spin-button {
 .recomandedItem {
     display: flex;
     align-items: baseline;
-    gap: 10px;
-    padding: 15px;
-    padding-bottom: 6px;
+    gap: 8px;
+    padding: 8px 20px;
     background: #000000;
     color: var(--whiteColor);
-    border-radius: 3px;
+    border-radius: 4px;
     justify-content: space-between;
 }
 
@@ -511,11 +509,17 @@ input::-webkit-inner-spin-button {
 }
 
 .prAction a {
-    padding: 12px;
+    padding: 6px 20px;
     color: #6F6F6F;
     border: 1px solid #6F6F6F;
     font-size: 15px;
     font-weight: 500;
+    transition: 0.3s;
+}
+
+.prAction a:hover {
+    background: #3d3d3d;
+    color: #fff;
 }
 
 .prAction {
@@ -629,7 +633,7 @@ input::-webkit-inner-spin-button {
     border-radius: 50%;
     background: #fff;
     box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.32);
-    font-size: 35px;
+    font-size: 24px;
 }
 
 .plate-slider-area .sliderPrevBtn4,
@@ -717,6 +721,11 @@ input::-webkit-inner-spin-button {
     font-size: 14px;
     color: #54595F;
     width: 100%;
+    transition: 0.2s;
+}
+
+.footer-block ul a:hover {
+    color: #000;
 }
 
 .footer-actions a {
