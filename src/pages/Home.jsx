@@ -31,11 +31,10 @@ export default function Home() {
           ))}
 
           <Divider />
-          <PlateSection title={platesInspiration.title} images={platesInspiration.images} />
+            <PlateSection title={platesInspiration.title} images={platesInspiration.images} />
           <Divider />
           <PlateSection title={platesStory.title} images={platesStory.images} />
         </div>
-
         <HistorySidebar />
       </div>
     </>
